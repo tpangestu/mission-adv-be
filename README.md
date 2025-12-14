@@ -482,17 +482,3 @@ Untuk debugging, tambahkan logging di controllers atau gunakan:
 ```bash
 DEBUG=* npm start
 ```
-
-## 📞 Support
-
-Jika ada pertanyaan atau issues, silakan:
-1. Cek troubleshooting section
-2. Review API endpoint documentation
-3. Verify database configuration
-4. Check environment variables setup
-
----
-
-**API Version**: 1.0.0
-**Last Updated**: 2024
-**Node.js Version**: 18+ recommended
